@@ -131,3 +131,14 @@
     @apply font-sans;
     }
 }
+
+@media print {
+  .print\:block > div {
+    break-after: page;
+    page-break-after: always;
+  }
+  .print\:block > div:last-child {
+    break-after: auto;
+    page-break-after: auto;
+  }
+}
